@@ -94,8 +94,8 @@ I'm currently learning **Java, C++, SQL** | *All suggestions are welcome! :)*
     - Hindi Translator at [Privacy Guides](https://crowdin.com/profile/bandirevanth)
     - [System Design Primer](https://github.com/donnemartin/system-design-primer) : [working on the Hindi version](https://github.com/bandirevanth/system-design-primer)  
   - Front-end / UI-UX
-    - **[Curator at uiverse.io](https://uiverse.io/profile/bandirevanth)** - My designs have received **47k+ views & 1k+ likes**.
-    - [CodePen](https://codepen.io/bandirevanth): **3.3k+ views**
+    - **[Curator at uiverse.io](https://uiverse.io/profile/bandirevanth)** - My designs have received **50k+ views & 1.1k+ likes**.
+    - [CodePen](https://codepen.io/bandirevanth): **4.2k+ views**
    
 ## Languages and Tools 🛠  
 <div align="center">  
