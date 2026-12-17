@@ -31,9 +31,6 @@ _These links are in order of relevance (as per my profile)_
 <a href="https://codepen.io/bandirevanth/">
     <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=CodePen&logoColor=#d16c06" alt=codepen style="margin-bottom: 5px;" />
 </a>
-<a href="https://x.com/bandi__revanth">
-  <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt=twitter/x style="margin-bottom: 5px;"/>
-</a>
 <a href="https://leetcode.com/u/bandi_revanth/">
     <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt=leetcode style="margin-bottom: 5px;" />
 </a>
